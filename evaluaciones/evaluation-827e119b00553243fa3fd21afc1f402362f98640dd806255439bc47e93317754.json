@@ -1,0 +1,11 @@
+{
+  "schema": "laplace-ef004-prospective-evaluation-v1",
+  "status": "unscorable_missed_capture_window",
+  "forecast_sha256": "d435adce21077f16f17dbb7e99ddc26da6a90364ffe3621b374567733a2d35b5",
+  "first_later_capture_at": "2026-12-28T02:14:42.330Z",
+  "evaluated": 0,
+  "missing_is_not_zero": true,
+  "automatic_trading": false,
+  "preserved_original_forecast": true,
+  "no_trading": true
+}
