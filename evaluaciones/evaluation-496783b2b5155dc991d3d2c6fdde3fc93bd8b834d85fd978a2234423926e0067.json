@@ -1,0 +1,2663 @@
+{
+  "schema": "laplace-ef004-prospective-evaluation-v1",
+  "status": "prospective_outcomes_measured",
+  "forecast_sha256": "e73bb72ba62e14906414f24a07340df9ab395a51a855b293c605beb74e19b241",
+  "model_sha256": "d3ac0075f035ef14bbbafdda700beafbef162a73a05e39efda07c65b83739c0a",
+  "input_capture_sha256": "c708446b527085933998e28b058e3a4975bf88433fc3f4ce0fa6f713a1119d76",
+  "outcome_capture_sha256": "b0146305edfe06c6166422785a6172dcd12417df6012c70983dd0c1cacd5b37f",
+  "decision_at": "2026-12-28T02:14:42.330Z",
+  "target_at": "2026-12-28T11:54:25.100Z",
+  "outcome_captured_at": "2026-12-28T13:21:52.304Z",
+  "pairs_evaluated": 26,
+  "all_comparable_observations": 128,
+  "excluded": [
+    {
+      "key": "ef004-02a39cf570cf021295fa69207ed051c3",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-64f09894fe70cf237bd0d2279011f34b",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0aa7d130c33001758ac6ce9049f9a338",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4e2631582e8f06ea1ed1b6374a52732a",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-89a2241695e20e472758241a49788142",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5dc997de644e3afc4b9bd6fc878eb058",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5fbc7f16f0a09289ac88df9c9515c7bd",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-74684f6b419f66624a9eceed4b288b5c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-93e7fd5fe73d8fcdea634bb071c99c92",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a2182b65dc47139d342406936e3c963e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-b14846fbc33ad6981f1b0e637a334575",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-caea820ff21b881298af2683f763c6cf",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-da5ad863be0caa4aa2946ba0e82ce829",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-db404f72eeb8ed42fca1e4054b28d411",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-dd75eb05f35418aa2a2b7dd2520eb527",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-e1c97c120f18fd1fe488ab1e4188fa0d",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0a4b717ac58cd5df32b936315830396f",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-1c632b18eac528fc804fb9c43fe0fd94",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-1cf3a02add9c836b8d8474feba3fc1d0",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-24d1754b5b89b9eead67ad6f36f2ce40",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-369233ea31914b5e0ca532889b9987cf",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4a00199b097e2659e25759eca19672a5",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-59e63b6d070e574cc082112d17da2aa6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5bb7f3d52442ef92fc44daf88b0820fd",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-7bfe01d6c8984c7bb6704ffb658a6563",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8181a5845d4b8207d8f05c8a75d44909",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-86ae7fb82c6556802b1e6e993f85ed3c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8b3a8caf9abd9eb2749fa2ff41a2f59a",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a845bf725f89c16ffe8ed75e297ccd89",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ab0a7a72174b7fd7b279399c93064fbd",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-b9e83f4ae01a5f4155063bf5012b91de",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-cdedc067692fa6c247933dd68b4a2398",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-d29cbc6332ba7639f11e0aa57802a824",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-e8c9515fa57bcc5c6b2f2e32c475c9a2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-fded62168959ce472326a2b72a7c29e3",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0009311614088694cbf349f5a827b794",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0009337fb5f612abf8dab80d847364bc",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0450448cd415f6dc0c8914a7dfa3ad12",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-04db29b72d0864b6c5355036183132e2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-09f7e37599bc329439a9bee73085a9b9",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-0a1ea09c5cf0168e7e7d20ae12009067",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-108b33c02909f6dc26c53509d1791767",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-11b3aa6faba1edbec47d0fdc8c04b79f",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-13364c129fe31df3344db3772c9a8d5c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-14176a86f8674b5e1442a11396baa8de",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-14ec1ca52a9e176945864e1af3c5b1b7",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-243d799390c4d8dcbd7931399df532ba",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-269420638c7e2f1a5d6df1d9ddb8e984",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-2bb95a86465bf4da2d46fbdc45984fc4",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-2d7675081ef15bb996b558fc7552915a",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-307fad216ca5bcc83900fb0e2719a290",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-31ff360d8d77adaa2295af1762777b55",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-342a2b8fb0311affc5551ca7c486d5e7",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-354aa3dbfd6e7fefa603c932bf6b434c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-36bf88b862aafcd640a1d252072cfb8d",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-36e97f6d7001ed93a35f3a0909d63360",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-411411a128c21e195c5d4fffc1e09d9f",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-412c7fb05b44842adf7ba55239589961",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4b1613daeab40b5099b0223ca77ec89e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4b465c20d1297b18457b6700d412a2f9",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4b68ac6ac216299e486673fb7a7497ae",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4da9b3ba2340a70e215bea48a7e0ca66",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4e5bf6c29097b63f0fdb73673bac7df2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4e5f08dc770fe7fe673509d7cf7bc144",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-4f237f30c9b0a94382621439151247f1",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-50beda1e1657ba22eacb80d89e45fc25",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-52c25f8fb1e4653737df66e9b97fe162",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-52c6cd8ace3f0dc382484666ab607179",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5342ae5b8fda242012962479e6e44937",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-56383e9f7ea3b8393cbf9db41d6b23ba",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-59f3425bd2f24851874b11e769093555",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5a5d0e504d9caef1d420bf1d949b1be6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5b0511946da3e9b2b8caeded6b4ccab2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5bd8bc280ae51abb412fc3a738d1610b",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-5d96de12ee58c064d87f861f80f7aa36",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-612809862d92bebeedfbfb7f010d5fbe",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-6898c98f3996df2f15ae5ce7f3ae5db3",
+      "reason": "no_matching_public_observation"
+    },
+    {
+      "key": "ef004-6d2048bdef6ddcbc3ab383cb5cdf4faa",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-716d04e34ede62af154d2685e9bf1c16",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-78f04eb2d854a086b1b9229609dedc61",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-7ad9e930936ac57605faa9ad9fb89f0b",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-7c5fda5f314aa611ffc7ebbe83352a18",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8245588c061b58726d32b9cd1e932601",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-83ef7158d0b67aff2bc658073bbc423a",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-86a4d1d347f96d9a8cd7b201ad1fdf26",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-86e815471f8b8ad0abe344070f3842d1",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-87bcab3951ca16a41eb619b8309eaf45",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-894293f1e984c4d0674908688cb5e027",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8a777447c34b99bbf96cd251a2f04614",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8b7fa8152d4f82ada52888fbcb7b66c7",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8da1c95740693915834f17dad9356eea",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-8f7bec1f656590e69bcd2c663e5b6a86",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9293b560e09ea6b335e04ed5cefb083d",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9509cfc17a713822f0a849183be0086e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9947509afbd108ce68c91b9432f7b7d9",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9a58dca21c4fd72df230b54b391aee47",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9a9fab5f77f3a0e4e474449f7b5d84af",
+      "reason": "no_matching_public_observation"
+    },
+    {
+      "key": "ef004-9ad261fd35615cdfaa687f508c3cfc99",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9b23e90161d8060a915b4cc906eb5314",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9ee097361cda0d961e482f56b4859f3f",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-9fa55abee1022cad14e32670377209fc",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a4240225869cead26c5aedab1fab37e7",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a5dbec712b0d48ff3e01d6e698c1792c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a5f070c4ce99a64f6d26c5e475eb8a53",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-a685325e122f470e42fc0ec2d582b0fe",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ab979c614a6a3c9920a1eed8a630f7fc",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ad6ca36c8464dee1d93c3d46432618c1",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-adff6d75454be10bbf48eb68f807d31c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-b1aeb3eed01fe8884a51c15f78ffb825",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-b556f234dde1d145182bc7dbbf13bb2e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-b8d21e4f26f3f83af7af4e9051db93a6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-babe4950b90864694b26e4c4ed55256c",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-bcf8f931b0e662a64eb47e8bad7aa030",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-bd62893910061b54b145779176500476",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-bd7f9eb4d9376d5ed13b8d07911c2173",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-bf0572a5f0853b3a188c416001bfdd15",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-bfa80179c6f8b72ee9a0b81bbf5b081a",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c1834f1789101970a5a3a215f754d6e6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c27f38505d29aded00e9f9db742f3f4e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c4af6450b4aa402f0f97bc2a92c36f9e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c6b03e16bef62521eb720912e297e1c6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c6bbbf4cd22a095abed9823741b887cb",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-c7b8392500f2f675b329c2b42c97d952",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-cda10baf11ce29a977988a1414b04293",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-cf96c585c3e33dbe215dada811dc7e5e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-d0462a4af8511af039a40d68e86e71e2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-d814cbca03d996305d89a2e7ccaf4f29",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-d94a9a2dd1d1a6f4b000f557912fa1d8",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-db4daef6c1272c4550fd7d5f9be6583e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-dc96e648d5dc8a654a6e4ffa80d0d1a9",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ddad71f753202621e1419f1ba6daef72",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ddb46aa31679d811c9c203768a85f332",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-df7817351e13acc32d9f95e1b38a01fe",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-e221b14013f4dc1a534907aa5dd9626e",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-e2e668e4d97b3369a038b6dd1bfc3d76",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-e92e72bb2aa77e9b250b1f22974cf4ad",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ea1be04e028d10f88d6c8e4c39ea0950",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ea20f5b37f7dcbd0491e4c7fedd8ec90",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-ee8d947775daafabc587d9a39945abc2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-f4b20f871a42993dfe1eca4fabc46438",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-f6f8c09b576e4e331d34f3c040343af2",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-f726138eaf64404ab5f713f5a2bcd775",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-fa790fcac14f47597d6c1ca52d6716fa",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-faa013c7a1f559acd2046fcbc3a8fec6",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-fae464902e750556dd82acbbbd4fe247",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-fce5551083f5976b9cf7b94f449be5db",
+      "reason": "stale_last_observation"
+    },
+    {
+      "key": "ef004-fdb13bf9cdf66277f46415495572dc0a",
+      "reason": "stale_last_observation"
+    }
+  ],
+  "comparisons": [
+    {
+      "key": "ef004-0b4fe0b1b794f204d27f89df6aa3e56b",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_block_tx_count",
+      "unit": "count",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 330.862752435,
+      "persistence_value": 150,
+      "actual_value": 444,
+      "normalized_model_abs_error": 0.49297275627450976,
+      "normalized_persistence_abs_error": 1.2810457516339868,
+      "paired_baseline_minus_model_error": 0.7880729953594771,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-17a3f565db036d9b2ec8af84200f3fbc",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_north_share",
+      "unit": "ratio",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 0.757013616073,
+      "persistence_value": 0.818181818182,
+      "actual_value": 0.7386363636363636,
+      "normalized_model_abs_error": 0.019935814805953512,
+      "normalized_persistence_abs_error": 0.08629165083001133,
+      "paired_baseline_minus_model_error": 0.06635583602405783,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-18bd47f234f2270f510a7e1df3058a2f",
+      "domain": "liquidez",
+      "variable": "BTC_bid_depth_usd_top10",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
+      "actual_observed_at": "2026-12-28T13:20:29.935Z",
+      "actual_known_at": "2026-12-28T13:20:29.935Z",
+      "estimated_value": 10683.5941068,
+      "persistence_value": 23671.4806472,
+      "actual_value": 60192.6071964,
+      "normalized_model_abs_error": 3.433093141195898,
+      "normalized_persistence_abs_error": 2.532476840891496,
+      "paired_baseline_minus_model_error": -0.9006163003044021,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-21b8d8424ba71a5f5f7c8993165c9e34",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_BTC_mark_price",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 48692,
+      "persistence_value": 48692,
+      "actual_value": 48399,
+      "normalized_model_abs_error": 0.0060541568088601444,
+      "normalized_persistence_abs_error": 0.0060541568088601444,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-39a6c8bfceb9c06687cbc12eaa54c618",
+      "domain": "blockchain_bitcoin_publica",
+      "variable": "K001_BTC_confirmed_block_height",
+      "unit": "count",
+      "source_url": "https://blockstream.info/api/blocks",
+      "actual_observed_at": "2026-12-28T12:19:25.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.173Z",
+      "estimated_value": 981962.202864,
+      "persistence_value": 981919,
+      "actual_value": 981999,
+      "normalized_model_abs_error": 0.00003749277698417266,
+      "normalized_persistence_abs_error": 0.00008151238071172536,
+      "paired_baseline_minus_model_error": 0.0000440196037275527,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-3d46a873edd5446d19f69e58709bceb2",
+      "domain": "cripto_global",
+      "variable": "ETH_USD_spot",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker",
+      "actual_observed_at": "2026-12-28T13:20:26.704Z",
+      "actual_known_at": "2026-12-28T13:20:28.878Z",
+      "estimated_value": 1562.87,
+      "persistence_value": 1562.87,
+      "actual_value": 1537.96,
+      "normalized_model_abs_error": 0.01603992273019952,
+      "normalized_persistence_abs_error": 0.01603992273019952,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-56198d29241e7e9f3f6d4b9016c1dfce",
+      "domain": "stablecoins_suministro_publico",
+      "variable": "K001_stablecoin_USDC_circulating_tokens",
+      "unit": "tokens",
+      "source_url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+      "actual_observed_at": "2026-12-28T13:20:30.082Z",
+      "actual_known_at": "2026-12-28T13:20:30.082Z",
+      "estimated_value": 69315270989.1,
+      "persistence_value": 69315270989.1,
+      "actual_value": 69215158190.53091,
+      "normalized_model_abs_error": 0.0014504172746300963,
+      "normalized_persistence_abs_error": 0.0014504172746300963,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-5ddaf73cd2fbafa12a75a7f044f57e62",
+      "domain": "mercado_global",
+      "variable": "CAD_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000209032706071,
+      "persistence_value": -0.000209032706071,
+      "actual_value": -0.00027886429517936563,
+      "normalized_model_abs_error": 1.1127936837928385,
+      "normalized_persistence_abs_error": 1.1127936837928385,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-81bb477c9e9eb36f135e00510a7264a6",
+      "domain": "defi_tvl_por_cadena",
+      "variable": "K001_DeFi_Arbitrum_tvl_usd",
+      "unit": "USD",
+      "source_url": "https://api.llama.fi/v2/chains",
+      "actual_observed_at": "2026-12-28T13:20:29.961Z",
+      "actual_known_at": "2026-12-28T13:20:29.961Z",
+      "estimated_value": 1107300807.93,
+      "persistence_value": 1101366337.09,
+      "actual_value": 1094996585.3458748,
+      "normalized_model_abs_error": 0.011248700711160825,
+      "normalized_persistence_abs_error": 0.0058233204482582915,
+      "paired_baseline_minus_model_error": -0.0054253802629025336,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-a37e83c78c450ded3a10026808e2e6c2",
+      "domain": "flujo",
+      "variable": "BTC_maker_sell_notional_usd",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/trades",
+      "actual_observed_at": "2026-12-28T13:20:29.918Z",
+      "actual_known_at": "2026-12-28T13:20:29.918Z",
+      "estimated_value": 443616.083191,
+      "persistence_value": 443616.083191,
+      "actual_value": 124561.44033965,
+      "normalized_model_abs_error": 1.9445356758756887,
+      "normalized_persistence_abs_error": 1.9445356758756887,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-b36e654b775c23fd4d1eb0c0bca2dcb0",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_N_W180_W90",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 214,
+      "persistence_value": 214,
+      "actual_value": 202,
+      "normalized_model_abs_error": 0.05741626794258373,
+      "normalized_persistence_abs_error": 0.05741626794258373,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-192d9a6f2c3aec238b9d78014d92cbc8",
+      "domain": "geomagnetismo",
+      "variable": "Kp_planetario",
+      "unit": "Kp",
+      "source_url": "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+      "actual_observed_at": "2026-12-28T09:00:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 1.67,
+      "persistence_value": 1.67,
+      "actual_value": 1.33,
+      "normalized_model_abs_error": 0.0971428571428571,
+      "normalized_persistence_abs_error": 0.0971428571428571,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-0c18398850ffec8e5771775eade37ffd",
+      "domain": "futuros_commodities",
+      "variable": "NG_F_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 2.97699999809,
+      "persistence_value": 2.97699999809,
+      "actual_value": 2.880000114440918,
+      "normalized_model_abs_error": 0.030960703206897283,
+      "normalized_persistence_abs_error": 0.030960703206897283,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-0de66c566c6322dedeb77bc6794b9136",
+      "domain": "bolsas_regionales",
+      "variable": "000001_SS_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T07:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.409238432793,
+      "persistence_value": 0.409238432793,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.409238432793,
+      "normalized_persistence_abs_error": 0.409238432793,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-235bff2eeb8f7a4ff1aa56cadb8a08a2",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_east_share",
+      "unit": "ratio",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 0.84289820011,
+      "persistence_value": 0.831168831169,
+      "actual_value": 0.7840909090909091,
+      "normalized_model_abs_error": 0.07006826163974414,
+      "normalized_persistence_abs_error": 0.05609284332706796,
+      "paired_baseline_minus_model_error": -0.01397541831267618,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-29b1269334d71c8cd06c195e7eadaf65",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_wf_alerts",
+      "unit": "count",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 68,
+      "persistence_value": 68,
+      "actual_value": 72,
+      "normalized_model_abs_error": 0.03018867924528302,
+      "normalized_persistence_abs_error": 0.03018867924528302,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-2da4121163f188e4578f380f2247a572",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_block_height",
+      "unit": "count",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 26728233.5347,
+      "persistence_value": 26725693,
+      "actual_value": 26728998,
+      "normalized_model_abs_error": 0.000028630211044988304,
+      "normalized_persistence_abs_error": 0.00012377651085475994,
+      "paired_baseline_minus_model_error": 0.00009514629980977164,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-3277c4036395b02856ea2c58e4900262",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_ETH_day_notional_volume_native",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 480651885.818,
+      "persistence_value": 568444883.279,
+      "actual_value": 757941874.1300298,
+      "normalized_model_abs_error": 0.3895658922216524,
+      "normalized_persistence_abs_error": 0.26622513406841625,
+      "paired_baseline_minus_model_error": -0.12334075815323614,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-343c6cb53b221e5d6d4b7f848d45b6ef",
+      "domain": "liquidez",
+      "variable": "BTC_top10_notional_imbalance",
+      "unit": "ratio",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
+      "actual_observed_at": "2026-12-28T13:20:29.935Z",
+      "actual_known_at": "2026-12-28T13:20:29.935Z",
+      "estimated_value": -0.073800804483,
+      "persistence_value": 0.85987538,
+      "actual_value": -0.10276563,
+      "normalized_model_abs_error": 0.053275998431378875,
+      "normalized_persistence_abs_error": 1.7706186736267568,
+      "paired_baseline_minus_model_error": 1.717342675195378,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-35805e57c87fd5ea44eb403f24297114",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_ETH_open_interest_base",
+      "unit": "ETH",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 670818.375385,
+      "persistence_value": 659408.7638,
+      "actual_value": 661683.2038000001,
+      "normalized_model_abs_error": 0.013712331652441826,
+      "normalized_persistence_abs_error": 0.003414043766270713,
+      "paired_baseline_minus_model_error": -0.010298287886171112,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-3b7b7cc46026a7627175880436408174",
+      "domain": "blockchain_bitcoin_publica",
+      "variable": "K001_BTC_confirmed_block_weight_wu",
+      "unit": "wu",
+      "source_url": "https://blockstream.info/api/blocks",
+      "actual_observed_at": "2026-12-28T12:19:25.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.173Z",
+      "estimated_value": 3992626.04718,
+      "persistence_value": 3993918,
+      "actual_value": 3992747,
+      "normalized_model_abs_error": 0.000030284316657594033,
+      "normalized_persistence_abs_error": 0.00029319642821150555,
+      "paired_baseline_minus_model_error": 0.00026291211155391153,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-48a404b70bae6ddb1d80cf44fc1ea9e7",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_BTC_open_interest_base",
+      "unit": "BTC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 51872.0175868,
+      "persistence_value": 51723.51318,
+      "actual_value": 51880.81014,
+      "normalized_model_abs_error": 0.00018052721187972827,
+      "normalized_persistence_abs_error": 0.0032295945193660442,
+      "paired_baseline_minus_model_error": 0.003049067307486316,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-5cead21d276cb2fa39b39f0c79f260fc",
+      "domain": "blockchain_bitcoin_publica",
+      "variable": "K001_BTC_confirmed_block_size_bytes",
+      "unit": "bytes",
+      "source_url": "https://blockstream.info/api/blocks",
+      "actual_observed_at": "2026-12-28T12:19:25.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.173Z",
+      "estimated_value": 1237906.84881,
+      "persistence_value": 1153560,
+      "actual_value": 1677653,
+      "normalized_model_abs_error": 0.25350764619188976,
+      "normalized_persistence_abs_error": 0.30213245177043274,
+      "paired_baseline_minus_model_error": 0.048624805578542984,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-8b3761688bbcd17dc676f82d12f4c004",
+      "domain": "defi_tvl_por_cadena",
+      "variable": "K001_DeFi_Ethereum_tvl_usd",
+      "unit": "USD",
+      "source_url": "https://api.llama.fi/v2/chains",
+      "actual_observed_at": "2026-12-28T13:20:29.961Z",
+      "actual_known_at": "2026-12-28T13:20:29.961Z",
+      "estimated_value": 33992860894.3,
+      "persistence_value": 33646870308.8,
+      "actual_value": 33078428496.327312,
+      "normalized_model_abs_error": 0.027655843884372724,
+      "normalized_persistence_abs_error": 0.017191799041621516,
+      "paired_baseline_minus_model_error": -0.010464044842751208,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-8b52074773fd1fe98914ac271500bf25",
+      "domain": "liquidez",
+      "variable": "BTC_spread_bps",
+      "unit": "bps",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
+      "actual_observed_at": "2026-12-28T13:20:29.935Z",
+      "actual_known_at": "2026-12-28T13:20:29.935Z",
+      "estimated_value": 0.00205502,
+      "persistence_value": 0.00205502,
+      "actual_value": 0.00206704,
+      "normalized_model_abs_error": 0.005815810100736496,
+      "normalized_persistence_abs_error": 0.005815810100736496,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8ba47de55fd3193152c5aa2cc7f04b04",
+      "domain": "cripto_global",
+      "variable": "BTC_USD_spot",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+      "actual_observed_at": "2026-12-28T13:20:28.220Z",
+      "actual_known_at": "2026-12-28T13:20:28.878Z",
+      "estimated_value": 48661.86,
+      "persistence_value": 48661.86,
+      "actual_value": 48377.03,
+      "normalized_model_abs_error": 0.005887526600115169,
+      "normalized_persistence_abs_error": 0.005887526600115169,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8bb40c837f25370043dcd7ede1228187",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_BTC_oracle_price",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 48710.6,
+      "persistence_value": 48710.6,
+      "actual_value": 48416.1,
+      "normalized_model_abs_error": 0.0060828255705876275,
+      "normalized_persistence_abs_error": 0.0060828255705876275,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-97457a51552c7224951a1f93cc381184",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_base_fee_gwei",
+      "unit": "gwei",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 0.049104135,
+      "persistence_value": 0.049104135,
+      "actual_value": 0.068810202,
+      "normalized_model_abs_error": 0.2258068689331369,
+      "normalized_persistence_abs_error": 0.2258068689331369,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-993804afd9b22e37a5e69ff4383977ea",
+      "domain": "stablecoins_suministro_publico",
+      "variable": "K001_stablecoin_USDT_circulating_tokens",
+      "unit": "tokens",
+      "source_url": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
+      "actual_observed_at": "2026-12-28T13:20:30.082Z",
+      "actual_known_at": "2026-12-28T13:20:30.082Z",
+      "estimated_value": 169306133114,
+      "persistence_value": 169357572427,
+      "actual_value": 169561486800.45602,
+      "normalized_model_abs_error": 0.001506221215625922,
+      "normalized_persistence_abs_error": 0.0012028029034287123,
+      "paired_baseline_minus_model_error": -0.00030341831219720967,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-b00b45e331cf50af57a7c6580f54753a",
+      "domain": "cripto_global",
+      "variable": "XRP_USD_spot",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/XRP-USD/ticker",
+      "actual_observed_at": "2026-12-28T13:20:25.971Z",
+      "actual_known_at": "2026-12-28T13:20:28.878Z",
+      "estimated_value": 0.7831,
+      "persistence_value": 0.7831,
+      "actual_value": 0.7664,
+      "normalized_model_abs_error": 0.021053958648512415,
+      "normalized_persistence_abs_error": 0.021053958648512415,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-b075f35af93a9676efff70155c8d3465",
+      "domain": "mercado_global",
+      "variable": "CAD_X_close",
+      "unit": "CAD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 1.43470001221,
+      "persistence_value": 1.43470001221,
+      "actual_value": 1.434000015258789,
+      "normalized_model_abs_error": 0.00048790815568475285,
+      "normalized_persistence_abs_error": 0.00048790815568475285,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-b733422cb28738028ca88a91907f6f18",
+      "domain": "defi_tvl_por_cadena",
+      "variable": "K001_DeFi_Base_tvl_usd",
+      "unit": "USD",
+      "source_url": "https://api.llama.fi/v2/chains",
+      "actual_observed_at": "2026-12-28T13:20:29.961Z",
+      "actual_known_at": "2026-12-28T13:20:29.961Z",
+      "estimated_value": 4200164460.2,
+      "persistence_value": 4161279061.94,
+      "actual_value": 4099262220.271089,
+      "normalized_model_abs_error": 0.02447203806921193,
+      "normalized_persistence_abs_error": 0.015041078486693034,
+      "paired_baseline_minus_model_error": -0.009430959582518895,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-c0303dfc4c86e99c2bf6130596e97104",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_count",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 246,
+      "persistence_value": 246,
+      "actual_value": 234,
+      "normalized_model_abs_error": 0.05161290322580645,
+      "normalized_persistence_abs_error": 0.05161290322580645,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-c3b7fb112cdee19ef58e4727e7e2be58",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_ETH_mark_price",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 1563.2,
+      "persistence_value": 1563.2,
+      "actual_value": 1538.7,
+      "normalized_model_abs_error": 0.01576830249396621,
+      "normalized_persistence_abs_error": 0.01576830249396621,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-c4b9759a044587e3baab4f3308f3dae4",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_block_gas_used",
+      "unit": "gas",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 13426911.4344,
+      "persistence_value": 11525615,
+      "actual_value": 59985343,
+      "normalized_model_abs_error": 1.8424251423525166,
+      "normalized_persistence_abs_error": 1.9176638528504872,
+      "paired_baseline_minus_model_error": 0.0752387104979706,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-d09992fd3c2df6b0e2d31627a7ca4d0a",
+      "domain": "flujo",
+      "variable": "BTC_maker_buy_notional_usd",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/trades",
+      "actual_observed_at": "2026-12-28T13:20:29.918Z",
+      "actual_known_at": "2026-12-28T13:20:29.918Z",
+      "estimated_value": 1329711.79345,
+      "persistence_value": 2414958.51661,
+      "actual_value": 27583.53622536,
+      "normalized_model_abs_error": 9.6801973295174,
+      "normalized_persistence_abs_error": 17.748068042800426,
+      "paired_baseline_minus_model_error": 8.067870713283027,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-d8ce91206f104a65619613cf1ee06a21",
+      "domain": "cripto_global",
+      "variable": "ADA_USD_spot",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/ADA-USD/ticker",
+      "actual_observed_at": "2026-12-28T13:20:24.524Z",
+      "actual_known_at": "2026-12-28T13:20:28.878Z",
+      "estimated_value": 0.12377,
+      "persistence_value": 0.12377,
+      "actual_value": 0.12326,
+      "normalized_model_abs_error": 0.003958244402188758,
+      "normalized_persistence_abs_error": 0.003958244402188758,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-e0e23b0f5fb4efaab648be09b63ba62d",
+      "domain": "cripto_global",
+      "variable": "SOL_USD_spot",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker",
+      "actual_observed_at": "2026-12-28T13:20:27.762Z",
+      "actual_known_at": "2026-12-28T13:20:28.878Z",
+      "estimated_value": 59.46,
+      "persistence_value": 59.46,
+      "actual_value": 58.95,
+      "normalized_model_abs_error": 0.008465432816001294,
+      "normalized_persistence_abs_error": 0.008465432816001294,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-e27b054ac6128f1adfee784ab4e03dc0",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_BTC_day_notional_volume_native",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 2271312980.83,
+      "persistence_value": 2298987555.58,
+      "actual_value": 2885615903.6117096,
+      "normalized_model_abs_error": 0.21528837432874665,
+      "normalized_persistence_abs_error": 0.20558955313286567,
+      "paired_baseline_minus_model_error": -0.009698821195880974,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-eac8fdba1dc1eb197ab0465682906e0c",
+      "domain": "mercado_global",
+      "variable": "CAD_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CAD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.0000557549749308,
+      "persistence_value": 0.0000557549749308,
+      "actual_value": -0.0015190550341879273,
+      "normalized_model_abs_error": 10.753310910449338,
+      "normalized_persistence_abs_error": 10.753310910449338,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-eca94608ed35622fe5afe7b14a251002",
+      "domain": "liquidez",
+      "variable": "BTC_ask_depth_usd_top10",
+      "unit": "USD",
+      "source_url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
+      "actual_observed_at": "2026-12-28T13:20:29.935Z",
+      "actual_known_at": "2026-12-28T13:20:29.935Z",
+      "estimated_value": -20690.4588162,
+      "persistence_value": 1783.42984664,
+      "actual_value": 73981.04733201,
+      "normalized_model_abs_error": 4.376378102389406,
+      "normalized_persistence_abs_error": 3.3374780339188024,
+      "paired_baseline_minus_model_error": -1.0389000684706038,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-edfc9b7c43b7f0a977d4afbffdd9b60c",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_ETH_oracle_price",
+      "unit": "USDC",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 1564.08,
+      "persistence_value": 1564.08,
+      "actual_value": 1539.4,
+      "normalized_model_abs_error": 0.01587853052821195,
+      "normalized_persistence_abs_error": 0.01587853052821195,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-f961e7fabaad6c33f436626a67842dc0",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_block_gas_utilization",
+      "unit": "ratio",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 0.223675890426,
+      "persistence_value": 0.192093583333,
+      "actual_value": 0.9997557166666666,
+      "normalized_model_abs_error": 1.8426767435100364,
+      "normalized_persistence_abs_error": 1.917663852849761,
+      "paired_baseline_minus_model_error": 0.07498710933972452,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-fdd230ecf33178aad9f9432d2a3e649d",
+      "domain": "blockchain_bitcoin_publica",
+      "variable": "K001_BTC_confirmed_block_tx_count",
+      "unit": "count",
+      "source_url": "https://blockstream.info/api/blocks",
+      "actual_observed_at": "2026-12-28T12:19:25.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.173Z",
+      "estimated_value": 10683.6302382,
+      "persistence_value": 10815,
+      "actual_value": 3368,
+      "normalized_model_abs_error": 2.063647457884344,
+      "normalized_persistence_abs_error": 2.1007052186177715,
+      "paired_baseline_minus_model_error": 0.0370577607334277,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-0bd8888159c448f819878d06bbae569b",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_green_alerts",
+      "unit": "count",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 76,
+      "persistence_value": 76,
+      "actual_value": 87,
+      "normalized_model_abs_error": 0.07801418439716312,
+      "normalized_persistence_abs_error": 0.07801418439716312,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-12d8ad8c59f1473b8c2d58bc56f8684f",
+      "domain": "mercado_global",
+      "variable": "EURUSD_X_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 1.06929004192,
+      "persistence_value": 1.06929004192,
+      "actual_value": 1.0684902667999268,
+      "normalized_model_abs_error": 0.000747469793617002,
+      "normalized_persistence_abs_error": 0.000747469793617002,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-40f437120c912b275b8247ba0ea1d3fc",
+      "domain": "mercado_global",
+      "variable": "GBPUSD_X_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 1.2772860527,
+      "persistence_value": 1.2772860527,
+      "actual_value": 1.2789685726165771,
+      "normalized_model_abs_error": 0.001316151132859709,
+      "normalized_persistence_abs_error": 0.001316151132859709,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-7c60dd83f6becf50ff5366ed70ec109b",
+      "domain": "mercado_global",
+      "variable": "EURUSD_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000855723411198,
+      "persistence_value": -0.000855723411198,
+      "actual_value": 0.0008544177177870901,
+      "normalized_model_abs_error": 6.400887754099873,
+      "normalized_persistence_abs_error": 6.400887754099873,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-cb0d370a7ee28d765225db126a9935b1",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_N_W90_E0",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 10.759098254,
+      "persistence_value": 12,
+      "actual_value": 11,
+      "normalized_model_abs_error": 0.04015029100000008,
+      "normalized_persistence_abs_error": 0.16666666666666666,
+      "paired_baseline_minus_model_error": 0.12651637566666657,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-e615d5a1ef5fd7421540639a4fb56d3b",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_current_alerts",
+      "unit": "count",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 77,
+      "persistence_value": 77,
+      "actual_value": 88,
+      "normalized_model_abs_error": 0.07801418439716312,
+      "normalized_persistence_abs_error": 0.07801418439716312,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-2518d9b320ca11b437477ff20113368a",
+      "domain": "mercado_global",
+      "variable": "AUDUSD_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.00078009696853,
+      "persistence_value": -0.00078009696853,
+      "actual_value": 0.001235307956754455,
+      "normalized_model_abs_error": 10.308430309797252,
+      "normalized_persistence_abs_error": 10.308430309797252,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-40556ede407569c4eca1b1bf7053217b",
+      "domain": "mercado_global",
+      "variable": "CHF_X_close",
+      "unit": "CHF",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CHF%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.863030016422,
+      "persistence_value": 0.863030016422,
+      "actual_value": 0.8643699884414673,
+      "normalized_model_abs_error": 0.0015520431711541027,
+      "normalized_persistence_abs_error": 0.0015520431711541027,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-4bc106821d3fb7cbac8a82fa902035ad",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_S_W180_W90",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 0,
+      "persistence_value": 0,
+      "actual_value": 1,
+      "normalized_model_abs_error": 1,
+      "normalized_persistence_abs_error": 1,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-51347eacdb6cdc4355196ac81b825b35",
+      "domain": "mercado_global",
+      "variable": "CHF_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CHF%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000104281796857,
+      "persistence_value": -0.000104281796857,
+      "actual_value": -0.0004395752957217687,
+      "normalized_model_abs_error": 2.319904983578811,
+      "normalized_persistence_abs_error": 2.319904983578811,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-6230d88f7d0159953e5d43d6ca0bd40b",
+      "domain": "mercado_global",
+      "variable": "AUDUSD_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000324930971078,
+      "persistence_value": -0.000324930971078,
+      "actual_value": 0.00006505534058546423,
+      "normalized_model_abs_error": 12.018354889801776,
+      "normalized_persistence_abs_error": 12.018354889801776,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-729b8166e017991851fd659eed9ba932",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_m45_count",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 18,
+      "persistence_value": 18,
+      "actual_value": 16,
+      "normalized_model_abs_error": 0.17391304347826086,
+      "normalized_persistence_abs_error": 0.17391304347826086,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8cdf7a2d95b5e708f6974d95542735d6",
+      "domain": "mercado_global",
+      "variable": "GBPUSD_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000817797543207,
+      "persistence_value": -0.000817797543207,
+      "actual_value": 0.001099239143884083,
+      "normalized_model_abs_error": 20.00051768033199,
+      "normalized_persistence_abs_error": 20.00051768033199,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-942deeff46210a4b6803c193da701170",
+      "domain": "mercado_global",
+      "variable": "JPY_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000252803882879,
+      "persistence_value": -0.000252803882879,
+      "actual_value": 0.00022138260423874235,
+      "normalized_model_abs_error": 10.215430781153035,
+      "normalized_persistence_abs_error": 10.215430781153035,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-a9c6b366ea2ba5b62ec4a1ca961090cc",
+      "domain": "mercado_global",
+      "variable": "AUDUSD_X_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AUDUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.649814784527,
+      "persistence_value": 0.649814784527,
+      "actual_value": 0.6505334377288818,
+      "normalized_model_abs_error": 0.0011026655017576394,
+      "normalized_persistence_abs_error": 0.0011026655017576394,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-be610134c16405012ded1ac59048cfb1",
+      "domain": "mercado_global",
+      "variable": "JPY_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.000283739565123,
+      "persistence_value": 0.000283739565123,
+      "actual_value": -0.0003811812471021156,
+      "normalized_model_abs_error": 3.4145421664967857,
+      "normalized_persistence_abs_error": 3.4145421664967857,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-cafb0f3fd960dcb57f2bc22d2b9f59fa",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_ETH_hourly_funding_rate",
+      "unit": "ratio",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 0.00000522167657923,
+      "persistence_value": 0.0000011704,
+      "actual_value": 0.0000125,
+      "normalized_model_abs_error": 0.6772580939139741,
+      "normalized_persistence_abs_error": 1.0542350012794566,
+      "paired_baseline_minus_model_error": 0.3769769073654825,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-dad9e025a618419924641fb36f409b9e",
+      "domain": "mercado_global",
+      "variable": "CHF_X_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CHF%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.000834646095309,
+      "persistence_value": 0.000834646095309,
+      "actual_value": -0.0010175680920022124,
+      "normalized_model_abs_error": 6.822392996646408,
+      "normalized_persistence_abs_error": 6.822392996646408,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-e5f505413385c4a4fb808f4334c36680",
+      "domain": "mercado_global",
+      "variable": "JPY_X_close",
+      "unit": "JPY",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 162.162002563,
+      "persistence_value": 162.162002563,
+      "actual_value": 162.61199951171875,
+      "normalized_model_abs_error": 0.002781192461251937,
+      "normalized_persistence_abs_error": 0.002781192461251937,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-ee4f04ea1aed5ecebf7b6039947d171e",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_N_E90_E180",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 2,
+      "persistence_value": 2,
+      "actual_value": 3,
+      "normalized_model_abs_error": 0.2222222222222222,
+      "normalized_persistence_abs_error": 0.2222222222222222,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-fbce8e2a1a7e266420143a7018eb3b8d",
+      "domain": "mercado_global",
+      "variable": "GBPUSD_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GBPUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.000114989346812,
+      "persistence_value": 0.000114989346812,
+      "actual_value": 0.0003196591373873268,
+      "normalized_model_abs_error": 5.33424230495293,
+      "normalized_persistence_abs_error": 5.33424230495293,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-48f76f8526644caf916e0dc856248206",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_S_W90_E0",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 2.32803602005,
+      "persistence_value": 3,
+      "actual_value": 3,
+      "normalized_model_abs_error": 0.22398799331666672,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": -0.22398799331666672,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-526cddb71a324fe6329afd2c0132fa36",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_S_E90_E180",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 7.7915298026,
+      "persistence_value": 6,
+      "actual_value": 5,
+      "normalized_model_abs_error": 0.6978824506500001,
+      "normalized_persistence_abs_error": 0.25,
+      "paired_baseline_minus_model_error": -0.4478824506500001,
+      "model_kind": "candidate"
+    },
+    {
+      "key": "ef004-a9f18eb01c2cf59aaf2feead23d64e45",
+      "domain": "mercado_global",
+      "variable": "EURUSD_X_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/EURUSD%3DX?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:20:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000106907942052,
+      "persistence_value": -0.000106907942052,
+      "actual_value": 0.00032058615876863006,
+      "normalized_model_abs_error": 8.002349527900543,
+      "normalized_persistence_abs_error": 8.002349527900543,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-01b9e3f6b45b24ab25bd1fe2c935fd78",
+      "domain": "blockchain_ethereum_publica",
+      "variable": "K001_ETH_finalized_block_gas_limit",
+      "unit": "gas",
+      "source_url": "https://ethereum-rpc.publicnode.com/",
+      "actual_observed_at": "2026-12-28T13:04:23.000Z",
+      "actual_known_at": "2026-12-28T13:20:30.636Z",
+      "estimated_value": 60000000,
+      "persistence_value": 60000000,
+      "actual_value": 60000000,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-020e8f76f820c74c3085c10285ff031a",
+      "domain": "mercado_global",
+      "variable": "DX_Y_NYB_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 106.240997314,
+      "persistence_value": 106.240997314,
+      "actual_value": 106.36499786376953,
+      "normalized_model_abs_error": 0.0011686368206692455,
+      "normalized_persistence_abs_error": 0.0011686368206692455,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-0393eb19e82e202785b8424d21458865",
+      "domain": "mercado_global",
+      "variable": "DX_Y_NYB_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": 0.00110184614367,
+      "persistence_value": 0.00110184614367,
+      "actual_value": -0.0007330827193806246,
+      "normalized_model_abs_error": 21.614008045887513,
+      "normalized_persistence_abs_error": 21.614008045887513,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-1d3a43c5746549d570c94e5bf4afe6a7",
+      "domain": "bolsas_regionales",
+      "variable": "000001_SS_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T07:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.00018389849185,
+      "persistence_value": -0.00018389849185,
+      "actual_value": 0.0006584409098545047,
+      "normalized_model_abs_error": 1.1603418092845337,
+      "normalized_persistence_abs_error": 1.1603418092845337,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-2091f13eb1210fc088a728156db1a9f4",
+      "domain": "futuros_commodities",
+      "variable": "GC_F_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 3625.19995117,
+      "persistence_value": 3625.19995117,
+      "actual_value": 3603,
+      "normalized_model_abs_error": 0.006088683956934588,
+      "normalized_persistence_abs_error": 0.006088683956934588,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-2aee35d141ab6abec608dfbf9be14d0d",
+      "domain": "futuros_commodities",
+      "variable": "GC_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00278220623136,
+      "persistence_value": -0.00278220623136,
+      "actual_value": -0.0004440029027296314,
+      "normalized_model_abs_error": 6.091110530947161,
+      "normalized_persistence_abs_error": 6.091110530947161,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3456d12d54f351f1943591c62f28f3b0",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_fl_alerts",
+      "unit": "count",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 2,
+      "persistence_value": 2,
+      "actual_value": 8,
+      "normalized_model_abs_error": 1,
+      "normalized_persistence_abs_error": 1,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-357591e64621727fc4014a6c7310e973",
+      "domain": "futuros_commodities",
+      "variable": "ZW_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.163636363636,
+      "persistence_value": 0.163636363636,
+      "actual_value": 0.4198895027624309,
+      "normalized_model_abs_error": 0.3177784590895561,
+      "normalized_persistence_abs_error": 0.3177784590895561,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3bbd6c4d983bea04b4835ad4f82cf978",
+      "domain": "futuros_commodities",
+      "variable": "SI_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00824986365339,
+      "persistence_value": -0.00824986365339,
+      "actual_value": 0.00035877271285152573,
+      "normalized_model_abs_error": 5.2537496729844,
+      "normalized_persistence_abs_error": 5.2537496729844,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3bc929dbe83cb7712842409a6a1f6333",
+      "domain": "futuros_commodities",
+      "variable": "ZS_F_close",
+      "unit": "USX",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 1252.5,
+      "persistence_value": 1252.5,
+      "actual_value": 1253.75,
+      "normalized_model_abs_error": 0.0009792401096748924,
+      "normalized_persistence_abs_error": 0.0009792401096748924,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3dffce6ed0deaf53af79b996326f9cab",
+      "domain": "futuros_commodities",
+      "variable": "ZS_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.31700489853,
+      "persistence_value": 0.31700489853,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.35522184370694493,
+      "normalized_persistence_abs_error": 0.35522184370694493,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3f2de73b2e9ee1de2bb69493774f38a5",
+      "domain": "mercado_global",
+      "variable": "DX_Y_NYB_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.875Z",
+      "estimated_value": -0.000037700668545,
+      "persistence_value": -0.000037700668545,
+      "actual_value": 0.00017861974758374126,
+      "normalized_model_abs_error": 1.529541363058352,
+      "normalized_persistence_abs_error": 1.529541363058352,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-4fcf5788add1a051092a45b011fa8550",
+      "domain": "futuros_commodities",
+      "variable": "NG_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0,
+      "persistence_value": 0,
+      "actual_value": -0.008643046570974885,
+      "normalized_model_abs_error": 4.500113496957597,
+      "normalized_persistence_abs_error": 4.500113496957597,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-5192b533111b2f701da5cdcf338d5a79",
+      "domain": "bolsas_regionales",
+      "variable": "N225_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.00117576837002,
+      "persistence_value": 0.00117576837002,
+      "actual_value": 0.00021238366266211048,
+      "normalized_model_abs_error": 2.817702413427723,
+      "normalized_persistence_abs_error": 2.817702413427723,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-53d6f063b21bce496291a89752122115",
+      "domain": "futuros_commodities",
+      "variable": "HG_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00237010351472,
+      "persistence_value": -0.00237010351472,
+      "actual_value": 0.0017357198787596516,
+      "normalized_model_abs_error": 6.466406483028919,
+      "normalized_persistence_abs_error": 6.466406483028919,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-58e1c60a14fee62f1a4145f415b8398d",
+      "domain": "futuros_commodities",
+      "variable": "ZS_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.000399121937048,
+      "persistence_value": -0.000399121937048,
+      "actual_value": 0.0015964880660911478,
+      "normalized_model_abs_error": 0.5678235450427916,
+      "normalized_persistence_abs_error": 0.5678235450427916,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-5dfb4c1f88e7c12f3f3e695532bacef3",
+      "domain": "futuros_commodities",
+      "variable": "CL_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.00223593479216,
+      "persistence_value": 0.00223593479216,
+      "actual_value": 0.0016069878318544228,
+      "normalized_model_abs_error": 0.15398746800016969,
+      "normalized_persistence_abs_error": 0.15398746800016969,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-66906655e21848cb31519869fcec1dbf",
+      "domain": "futuros_commodities",
+      "variable": "GC_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00154357738924,
+      "persistence_value": -0.00154357738924,
+      "actual_value": 0.0001109976514768189,
+      "normalized_model_abs_error": 4.468016701960957,
+      "normalized_persistence_abs_error": 4.468016701960957,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-70a4c5f7e09e9373f871feffd0534257",
+      "domain": "futuros_commodities",
+      "variable": "ZS_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZS%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.000399281298976,
+      "persistence_value": 0.000399281298976,
+      "actual_value": 0.00019942167779729537,
+      "normalized_model_abs_error": 0.5101416765341064,
+      "normalized_persistence_abs_error": 0.5101416765341064,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-7e8b2db4a870851eeb1acb1d9ac854e1",
+      "domain": "futuros_commodities",
+      "variable": "CL_F_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 80.5899963379,
+      "persistence_value": 80.5899963379,
+      "actual_value": 80.95999908447266,
+      "normalized_model_abs_error": 0.004584348293515338,
+      "normalized_persistence_abs_error": 0.004584348293515338,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8735e3c5a759e02304ab20168b8b9986",
+      "domain": "futuros_commodities",
+      "variable": "NG_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.539170506912,
+      "persistence_value": 0.539170506912,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.4672942857120182,
+      "normalized_persistence_abs_error": 0.4672942857120182,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8787e44993701737ea2ef5f559a9ca9b",
+      "domain": "futuros_commodities",
+      "variable": "SI_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.674351585014,
+      "persistence_value": 0.674351585014,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.7589202946801346,
+      "normalized_persistence_abs_error": 0.7589202946801346,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-8b998fd60aabb2d4744d29c2aad9e2c7",
+      "domain": "futuros_commodities",
+      "variable": "HG_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.881188118812,
+      "persistence_value": 0.881188118812,
+      "actual_value": 0,
+      "normalized_model_abs_error": 1.0445750825088225,
+      "normalized_persistence_abs_error": 1.0445750825088225,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-90d3c6d4691514f318541cb5facd790c",
+      "domain": "bolsas_regionales",
+      "variable": "N225_close",
+      "unit": "JPY",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 60022.640625,
+      "persistence_value": 60022.640625,
+      "actual_value": 59947.26953125,
+      "normalized_model_abs_error": 0.0012498900394743713,
+      "normalized_persistence_abs_error": 0.0012498900394743713,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-93331352708b8f8d071bc8021217a32c",
+      "domain": "futuros_commodities",
+      "variable": "CL_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.414768263943,
+      "persistence_value": 0.414768263943,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.41467603980928897,
+      "normalized_persistence_abs_error": 0.41467603980928897,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-994924d649e37e0d35d648279dd6d56d",
+      "domain": "futuros_commodities",
+      "variable": "CL_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00173576809397,
+      "persistence_value": -0.00173576809397,
+      "actual_value": -0.00012353654325132163,
+      "normalized_model_abs_error": 2.5973076507231925,
+      "normalized_persistence_abs_error": 2.5973076507231925,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-9da89db84fdd2a70ae4d021ecd5af5b1",
+      "domain": "futuros_commodities",
+      "variable": "ZW_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00138344499815,
+      "persistence_value": -0.00138344499815,
+      "actual_value": 0.004146515961848618,
+      "normalized_model_abs_error": 1.8712203202556437,
+      "normalized_persistence_abs_error": 1.8712203202556437,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-9ea92abb6d932c2147f77056f2ab1379",
+      "domain": "futuros_commodities",
+      "variable": "ZC_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.116666666667,
+      "persistence_value": 0.116666666667,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.08453325444524633,
+      "normalized_persistence_abs_error": 0.08453325444524633,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-a32a62f18f3d328ba0d0e9e7f15c46de",
+      "domain": "futuros_commodities",
+      "variable": "HG_F_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 5.47849988937,
+      "persistence_value": 5.47849988937,
+      "actual_value": 5.478000164031982,
+      "normalized_model_abs_error": 0.00009068602525529118,
+      "normalized_persistence_abs_error": 0.00009068602525529118,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-a660795ad42c1b6888550ac950e88580",
+      "domain": "bolsas_regionales",
+      "variable": "000001_SS_close",
+      "unit": "CNY",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T07:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 3552.28710938,
+      "persistence_value": 3552.28710938,
+      "actual_value": 3553.669677734375,
+      "normalized_model_abs_error": 0.0003863404782917747,
+      "normalized_persistence_abs_error": 0.0003863404782917747,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-a7fcbdc80fbc75f33bfaed310143114f",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_max_magnitude",
+      "unit": "magnitude",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 5.8,
+      "persistence_value": 5.8,
+      "actual_value": 5.8,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-ab6bd91e305e9157a2c6e490e1eebf3f",
+      "domain": "futuros_commodities",
+      "variable": "ZC_F_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.000567054168866,
+      "persistence_value": 0.000567054168866,
+      "actual_value": 0.0011363637586480103,
+      "normalized_model_abs_error": 0.22546543328566065,
+      "normalized_persistence_abs_error": 0.22546543328566065,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-d0e976e696fe4e96285ec6faa0bd0d1e",
+      "domain": "futuros_commodities",
+      "variable": "ZW_F_close",
+      "unit": "USX",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 541.75,
+      "persistence_value": 541.75,
+      "actual_value": 543.75,
+      "normalized_model_abs_error": 0.003634711494775102,
+      "normalized_persistence_abs_error": 0.003634711494775102,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-d77175ac4f24dd4a071ee6e2e1dc20ec",
+      "domain": "futuros_commodities",
+      "variable": "HG_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00191474040341,
+      "persistence_value": -0.00191474040341,
+      "actual_value": 0.0006391207031520251,
+      "normalized_model_abs_error": 5.6278147375041625,
+      "normalized_persistence_abs_error": 5.6278147375041625,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-edb54033ab23f02b02a1809cf1273bd1",
+      "domain": "futuros_commodities",
+      "variable": "SI_F_close",
+      "unit": "USD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 42.25,
+      "persistence_value": 42.25,
+      "actual_value": 41.814998626708984,
+      "normalized_model_abs_error": 0.010216695673535585,
+      "normalized_persistence_abs_error": 0.010216695673535585,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-f1762a0a994328f113fad98081b5ee47",
+      "domain": "futuros_commodities",
+      "variable": "SI_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SI%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": -0.00248211327255,
+      "persistence_value": -0.00248211327255,
+      "actual_value": 0.0010767045231886143,
+      "normalized_model_abs_error": 3.7958369549667497,
+      "normalized_persistence_abs_error": 3.7958369549667497,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-f356458739bb4461a74e056242a8a42d",
+      "domain": "bolsas_regionales",
+      "variable": "N225_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.000183150791604,
+      "persistence_value": 0.000183150791604,
+      "actual_value": -0.0010488746205793175,
+      "normalized_model_abs_error": 1.8209374526748257,
+      "normalized_persistence_abs_error": 1.8209374526748257,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-f581631062bfba120c137d986d230ea3",
+      "domain": "futuros_commodities",
+      "variable": "GC_F_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.674458576831,
+      "persistence_value": 0.674458576831,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.5407050614943462,
+      "normalized_persistence_abs_error": 0.5407050614943462,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-fb37b49076db03a1023547418b06655b",
+      "domain": "bolsas_regionales",
+      "variable": "000001_SS_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T07:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.00250356990367,
+      "persistence_value": -0.00250356990367,
+      "actual_value": 0.0015901113530099472,
+      "normalized_model_abs_error": 2.3081002173324494,
+      "normalized_persistence_abs_error": 2.3081002173324494,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-149d81c192b82e50cfb8ceaeafcf6151",
+      "domain": "futuros_commodities",
+      "variable": "NG_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NG%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.00100824105108,
+      "persistence_value": 0.00100824105108,
+      "actual_value": -0.001734562770149022,
+      "normalized_model_abs_error": 8.739180241521371,
+      "normalized_persistence_abs_error": 8.739180241521371,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-685f765e81b2c4dbaa529271fa056248",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_N_E0_E90",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 8,
+      "persistence_value": 8,
+      "actual_value": 8,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-c093dc9596bd329effc5c321873c55d2",
+      "domain": "futuros_commodities",
+      "variable": "ZC_F_close",
+      "unit": "USX",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 441,
+      "persistence_value": 441,
+      "actual_value": 440.25,
+      "normalized_model_abs_error": 0.0016825574873808188,
+      "normalized_persistence_abs_error": 0.0016825574873808188,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-c6a88f20ea2f7ade4bb242c41afce382",
+      "domain": "noticias_geolocalizadas",
+      "variable": "gdacs_eq_alerts",
+      "unit": "count",
+      "source_url": "https://www.gdacs.org/xml/rss.xml",
+      "actual_observed_at": "2026-12-28T13:20:31.371Z",
+      "actual_known_at": "2026-12-28T13:20:31.371Z",
+      "estimated_value": 5,
+      "persistence_value": 5,
+      "actual_value": 6,
+      "normalized_model_abs_error": 1,
+      "normalized_persistence_abs_error": 1,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-dc8d55e54b1df73501b17a14bb74d7f5",
+      "domain": "futuros_commodities",
+      "variable": "ZC_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZC%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:15:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0.000567054168866,
+      "persistence_value": 0.000567054168866,
+      "actual_value": -0.0005676979999186919,
+      "normalized_model_abs_error": 0.001134752168784692,
+      "normalized_persistence_abs_error": 0.001134752168784692,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-33b6da47b20ae2217c6cb7cd10781e90",
+      "domain": "derivados_perpetuos_publicos",
+      "variable": "D001_hyperliquid_BTC_hourly_funding_rate",
+      "unit": "ratio",
+      "source_url": "https://api.hyperliquid.xyz/info",
+      "actual_observed_at": "2026-12-28T13:20:31.163Z",
+      "actual_known_at": "2026-12-28T13:20:31.163Z",
+      "estimated_value": 0.0000125,
+      "persistence_value": 0.0000125,
+      "actual_value": 0.0000125,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3a1e51c60cb20d8861fb34d690dde7ee",
+      "domain": "bolsas_regionales",
+      "variable": "HSI_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T08:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.00841774728396,
+      "persistence_value": -0.00841774728396,
+      "actual_value": 0.0014240031242630478,
+      "normalized_model_abs_error": 3.9821722296638935,
+      "normalized_persistence_abs_error": 3.9821722296638935,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3a5f965c72987510bb95e9b0773136b7",
+      "domain": "bolsas_regionales",
+      "variable": "HSI_close",
+      "unit": "HKD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T08:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 22484.8105469,
+      "persistence_value": 22484.8105469,
+      "actual_value": 22383.55078125,
+      "normalized_model_abs_error": 0.00446572426456752,
+      "normalized_persistence_abs_error": 0.00446572426456752,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-3c2c9477fdf635f77b6de826a272f207",
+      "domain": "bolsas_regionales",
+      "variable": "KS11_close",
+      "unit": "KRW",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 5177.91015625,
+      "persistence_value": 5177.91015625,
+      "actual_value": 5139.08984375,
+      "normalized_model_abs_error": 0.007399376566415179,
+      "normalized_persistence_abs_error": 0.007399376566415179,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-4cb3a0be311d99b71df900fa7a9ee52a",
+      "domain": "bolsas_regionales",
+      "variable": "STI_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T09:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.000151716248487,
+      "persistence_value": -0.000151716248487,
+      "actual_value": 0.001030027062109986,
+      "normalized_model_abs_error": 1.8062806657167072,
+      "normalized_persistence_abs_error": 1.8062806657167072,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-4d5b0c457c1d7908a474f419bf1189c9",
+      "domain": "bolsas_regionales",
+      "variable": "KS11_relative_volume_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.373983739837,
+      "persistence_value": 0.373983739837,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0.373983739837,
+      "normalized_persistence_abs_error": 0.373983739837,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-6bf64bf12fb8c370c21402bfa622c7a8",
+      "domain": "bolsas_regionales",
+      "variable": "TWII_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T05:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.00269348049004,
+      "persistence_value": 0.00269348049004,
+      "actual_value": -0.0010857651313210357,
+      "normalized_model_abs_error": 3.7496713599852143,
+      "normalized_persistence_abs_error": 3.7496713599852143,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-6ce1e754b9e0310f2d1beb0add4b21a7",
+      "domain": "bolsas_regionales",
+      "variable": "HSI_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T08:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.000375703928189,
+      "persistence_value": -0.000375703928189,
+      "actual_value": 0.001696058736799532,
+      "normalized_model_abs_error": 82.65467662569965,
+      "normalized_persistence_abs_error": 82.65467662569965,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-87432f9cc3f84d06fcbe2a25478bb7ad",
+      "domain": "bolsas_regionales",
+      "variable": "STI_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T09:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.000833089906643,
+      "persistence_value": -0.000833089906643,
+      "actual_value": 0.0019655496160026686,
+      "normalized_model_abs_error": 8.115873805219383,
+      "normalized_persistence_abs_error": 8.115873805219383,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-965c3bfc87d58d060520a673d24e5e8f",
+      "domain": "bolsas_regionales",
+      "variable": "STI_close",
+      "unit": "SGD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T09:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 4811.12011719,
+      "persistence_value": 4811.12011719,
+      "actual_value": 4827.81005859375,
+      "normalized_model_abs_error": 0.0034671321828137606,
+      "normalized_persistence_abs_error": 0.0034671321828137606,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-a9b75b9ef8a1ffdb5149d5f028616f77",
+      "domain": "bolsas_regionales",
+      "variable": "KS11_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": -0.00099795911146,
+      "persistence_value": -0.00099795911146,
+      "actual_value": 0.0016436528120526248,
+      "normalized_model_abs_error": 0.5572446013564124,
+      "normalized_persistence_abs_error": 0.5572446013564124,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-aa1f58d51dbbe772c817d58827f39d90",
+      "domain": "futuros_commodities",
+      "variable": "ZW_F_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZW%3DF?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T13:10:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.208Z",
+      "estimated_value": 0,
+      "persistence_value": 0,
+      "actual_value": 0,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-de40dd42ce1ef716b392271b422bd513",
+      "domain": "bolsas_regionales",
+      "variable": "TWII_close",
+      "unit": "TWD",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T05:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 37500.5507812,
+      "persistence_value": 37500.5507812,
+      "actual_value": 37870.33984375,
+      "normalized_model_abs_error": 0.00972105343546765,
+      "normalized_persistence_abs_error": 0.00972105343546765,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-e7aa1a9a86fb954a644b3b61cd6c7228",
+      "domain": "bolsas_regionales",
+      "variable": "KS11_return_5m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T06:05:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.000680045896524,
+      "persistence_value": 0.000680045896524,
+      "actual_value": 0.0005001794164080046,
+      "normalized_model_abs_error": 0.060465064858854334,
+      "normalized_persistence_abs_error": 0.060465064858854334,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-f30014d796a251383642ed4439a5f8cf",
+      "domain": "bolsas_regionales",
+      "variable": "TWII_return_30m",
+      "unit": "ratio",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=5m&range=5d&includePrePost=false&events=div%2Csplits",
+      "actual_observed_at": "2026-12-28T05:35:00.000Z",
+      "actual_known_at": "2026-12-28T13:20:29.288Z",
+      "estimated_value": 0.0026146268074,
+      "persistence_value": 0.0026146268074,
+      "actual_value": -0.0038055126959725947,
+      "normalized_model_abs_error": 43.00244755382003,
+      "normalized_persistence_abs_error": 43.00244755382003,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    },
+    {
+      "key": "ef004-0201b9103bcd28f93bfdc9358010fcb2",
+      "domain": "sismologia_global",
+      "variable": "earthquakes_24h_S_E0_E90",
+      "unit": "count",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_day.geojson",
+      "actual_observed_at": "2026-12-28T13:20:29.169Z",
+      "actual_known_at": "2026-12-28T13:20:29.169Z",
+      "estimated_value": 1,
+      "persistence_value": 1,
+      "actual_value": 1,
+      "normalized_model_abs_error": 0,
+      "normalized_persistence_abs_error": 0,
+      "paired_baseline_minus_model_error": 0,
+      "model_kind": "persistence"
+    }
+  ],
+  "mean_normalized_candidate_mae": 1.017353213833596,
+  "mean_normalized_persistence_mae": 1.3476674881826853,
+  "improvement_vs_persistence": 0.2451007219848529,
+  "production_activation_allowed": false,
+  "confidence_not_certified": true,
+  "automatic_trading": false,
+  "note": "Una evaluación prospectiva aislada no certifica capacidad predictiva",
+  "evaluation_sha256": "496783b2b5155dc991d3d2c6fdde3fc93bd8b834d85fd978a2234423926e0067",
+  "preserved_original_forecast": true,
+  "no_trading": true
+}
